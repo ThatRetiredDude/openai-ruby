@@ -1,5 +1,18 @@
 # Changelog
 
+## [1.20.2](https://github.com/openai/openai-ruby/compare/v1.20.1...v1.20.2) (2026-12-24)
+
+
+### Chores
+
+* **deps-dev:** bump the development-dependencies group with 3 updates ([#1265](https://github.com/openai/openai-ruby/issues/1265)) ([4ef3d67](https://github.com/openai/openai-ruby/commit/4ef3d6714e756034b251df2f05a52292d0a009f7))
+* **deps-dev:** bump webmock from 4.3.0 to 5.1.0 ([#1266](https://github.com/openai/openai-ruby/issues/1266)) ([11a435c](https://github.com/openai/openai-ruby/commit/11a435cff6acc67828ca9e5c251f1b8a47c75f33))
+
+
+### Documentation
+
+* **webhooks:** clarify Ruby delivery idempotency ([#1278](https://github.com/openai/openai-ruby/issues/1278)) ([79f1917](https://github.com/openai/openai-ruby/commit/79f191748105e6530786ac68a318327475f4865f))
+
 ## [1.20.1](https://github.com/openai/openai-ruby/compare/v1.20.0...v1.20.1) (2026-12-23)
 
 
